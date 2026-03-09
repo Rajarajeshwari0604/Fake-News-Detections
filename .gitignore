@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python environment files
+.python-version
+
+# Logs
+*.log
+
+# SQLite database
+*.sqlite3
+db.sqlite3
+database.db
+
+# Secret / env files
+.env
+.env.*
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Flask / Django cache
+instance/
+
+# Testing / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Node modules
+node_modules/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Large files - keep local
+glove.6B.50d.txt
+glove.6B.100d.txt
+glove.6B.200d.txt
+glove.6B.300d.txt
